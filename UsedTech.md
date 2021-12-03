@@ -10,7 +10,7 @@ In this project I'm using Svelte and the D3 library
 >
 > Source: [Svelte developers](https://svelte.dev/)
 
-Read more about my experience with Svelte [here](./Svelte.md)
+Read more about my experience with Svelte [here](https://github.com/Kuckelkorn/frontend-applications/wiki/Svelte#svelte)
 
 ## D3
 
@@ -18,4 +18,4 @@ Read more about my experience with Svelte [here](./Svelte.md)
 >
 > Source: [D3 developers](https://d3js.org/)
 
-Read more about my experience with D3 [here](./D3.md)
+Read more about my experience with D3 [here](https://github.com/Kuckelkorn/frontend-applications/wiki/D3#d3)
